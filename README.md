@@ -1,12 +1,17 @@
-# To Run the Code
+# To Run the Code, follow the steps: 
 
-Follow the following steps:
+1. Clone the repository:
 
-1. Download the zip file.
-2. Extract it.
-3. Open the extracted folder in JAVA IDE.
-4. Go to `src/Main.java`.
-5. Run the main function.
+   ```bash
+   git clone https://github.com/VCoder747-sys/GameOfLIfe-ChargePoint.git
+   ```
+2. Open the project in your preferred Java IDE.
+3. Ensure that the configured JDK version is 8 or higher.
+4. Navigate to the `src` directory.
+5. Open `Main.java`.
+6. Run the `main()` method.
+7. The Game of Life simulation will start and successive generations of the board will be displayed in the console.
+
 
 # Project Overview
 
